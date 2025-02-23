@@ -115,8 +115,25 @@ Support SeasonJob Plugin After 1.1.1 Version!
 ```
 
 # How Use Event Listeners?
+you can create a event like
 ```java
+import Libs.API.ir.parham.SeasonJobsAPI.Event.Job.JobEvent;
+import Libs.API.ir.parham.SeasonJobsAPI.Event.SeasonHandler;
+import Libs.API.ir.parham.SeasonJobsAPI.Event.SeasonListener;
 
-
+public class Listener implements SeasonListener {
+    
+    @SeasonHandler
+    public void onJobEvent(JobEvent seasonEvent) {
+        
+    }
+}
+```
+you can use infinite handler in a class and you can change event type for your usage now we have this events {
+JobEvent, JobCreateEvent, JobDeleteEvent, JobEditEvent}
+and register event in plugin 
+```java
+new SeasonEventManager.addListener(new Listener  //your listener class)
+```
 
 You can create addons with api and upload in spigot :). for create the best roleplay job plugin! #first_rp_plugin 
