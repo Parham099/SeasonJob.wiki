@@ -1,3 +1,6 @@
+# Plugin Video (This video for v2.0.0 bugs are fixed at v3.0.0)
+https://youtu.be/YoyzRJ2In7A?si=mT35zt9tTkGVwdrJ
+
 # How Use PlaceHolders?
 Install placeholder api plugin and add seasonjobsExpansion to expansion folder
 
