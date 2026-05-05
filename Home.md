@@ -59,4 +59,4 @@ Support SeasonJob Plugin After 1.1.1 Version!
 - %seasonjobs_listmembers_size% get player job members
 - %seasonjobs_listmembers_max% get player job max member size
 
-You can create addons with api and upload in spigot :). for create the best roleplay job plugin! #first_rp_plugin 
+You can create addons with api and upload in spigot :). To create the best roleplay job plugin! #first_rp_plugin 
